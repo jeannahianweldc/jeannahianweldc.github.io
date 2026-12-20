@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://jeannahianweldc.github.io/sitemap.xml
